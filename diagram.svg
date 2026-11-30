@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" font-family="Arial, sans-serif" font-size="16">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="900" height="160" fill="white"/>
+  <g fill="#eef3ff" stroke="#333" stroke-width="2">
+    <rect x="20" y="45" width="170" height="70" rx="8"/>
+    <rect x="250" y="45" width="170" height="70" rx="8"/>
+    <rect x="480" y="45" width="170" height="70" rx="8"/>
+    <rect x="710" y="45" width="170" height="70" rx="8"/>
+  </g>
+  <g stroke="#333" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="190" y1="80" x2="248" y2="80"/>
+    <line x1="420" y1="80" x2="478" y2="80"/>
+    <line x1="650" y1="80" x2="708" y2="80"/>
+  </g>
+  <g fill="#111" text-anchor="middle">
+    <text x="105" y="76" font-weight="bold">User Input</text>
+    <text x="105" y="98" font-size="13">weight, height, age</text>
+    <text x="335" y="76" font-weight="bold">BMI Calculation</text>
+    <text x="335" y="98" font-size="13">+ category</text>
+    <text x="565" y="76" font-weight="bold">Plan Lookup</text>
+    <text x="565" y="98" font-size="13">+ age note</text>
+    <text x="795" y="76" font-weight="bold">Output</text>
+    <text x="795" y="98" font-size="13">+ saved to history.txt</text>
+  </g>
+</svg>

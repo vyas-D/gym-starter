@@ -12,7 +12,7 @@ The script asks for weight, height, and age, validates the input, calculates BMI
 
 Input -> BMI calculation -> Category -> Plan lookup + age note -> Output and history.txt
 
-![System diagram](diagram.png)
+![System diagram](diagram.svg)
 
 ## Tech Stack
 
