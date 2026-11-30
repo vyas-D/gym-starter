@@ -49,7 +49,13 @@ def get_number(prompt, low, high):
             return value
         print(f"Please enter a value between {low} and {high}.")
 
-
+def save_result(bmi, category, age):
+    # Failing to save shouldn't stop the user from seeing their plan.
+    try:
+        with open("history.txt", "a") as f:
+            f.write(f"age={age:.0f} bmi={bmi:.1f} category={category}\n")
+    except OSError:
+        print("(Could not save to history.txt)")
 def main():
     weight = get_number("Weight (kg): ", 20, 300)
     height = get_number("Height (cm): ", 100, 250)
@@ -59,7 +65,9 @@ def main():
     category = bmi_category(bmi)
     print(f"\nBMI: {bmi:.1f} ({category})")
     print(f"Plan: {PLANS[category]}")
-    print(f"Note: {age_note(age)}")
+    print(f"Note: {age_note(age)}")    
+    save_result(bmi, category, age)
+
 
 
 if __name__ == "__main__":
