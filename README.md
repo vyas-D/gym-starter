@@ -50,4 +50,4 @@ BMI ignores muscle mass, so the plan is only a rough starting point, not medical
 
 ## Demo
 
-[Video walkthrough](PASTE-LINK-HERE)
+[Video walkthrough](https://drive.google.com/file/d/1-Ib8GPAvaYarV9LKYrLeKsQeXpTob3cb/view?usp=sharing)
